@@ -5,5 +5,5 @@
 * [Bitmap回收](https://github.com/HuanTanSheng/EasyPhotos/wiki/Bitmap%E5%9B%9E%E6%94%B6)
 * [更新媒体文件到媒体库](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E6%9B%B4%E6%96%B0%E5%AA%92%E4%BD%93%E6%96%87%E4%BB%B6%E5%88%B0%E5%AA%92%E4%BD%93%E5%BA%93)
 * [屏幕方向设置](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%B1%8F%E5%B9%95%E6%96%B9%E5%90%91%E8%AE%BE%E7%BD%AE)
-* 自定义UI
+* [自定义UI样式](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89UI%E6%A0%B7%E5%BC%8F)
 * 多语言
