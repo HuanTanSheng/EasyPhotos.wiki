@@ -1,5 +1,6 @@
 欢迎来到 EasyPhotos wiki，这里主要展示EasyPhotos的使用文档。    
 
+* [关于权限](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%85%B3%E4%BA%8E%E6%9D%83%E9%99%90)
 * [相机与相册](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E7%9B%B8%E6%9C%BA%E4%B8%8E%E7%9B%B8%E5%86%8C)  
 * [图片添加水印](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%9B%BE%E7%89%87%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0)
 * [Bitmap回收](https://github.com/HuanTanSheng/EasyPhotos/wiki/Bitmap%E5%9B%9E%E6%94%B6)
@@ -7,4 +8,3 @@
 * [屏幕方向设置](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%B1%8F%E5%B9%95%E6%96%B9%E5%90%91%E8%AE%BE%E7%BD%AE)
 * [自定义UI样式](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89UI%E6%A0%B7%E5%BC%8F)
 * [多语言](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%A4%9A%E8%AF%AD%E8%A8%80)
-* [关于权限](https://github.com/HuanTanSheng/EasyPhotos/wiki/%E5%85%B3%E4%BA%8E%E6%9D%83%E9%99%90)
