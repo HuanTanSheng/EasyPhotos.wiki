@@ -1,6 +1,6 @@
 #### 自定义UI样式    
 ------    
-如果EasyPhotos的默认样式与你的app风格不符，可以在你的app的`colors`文件里进行修改  -
+如果EasyPhotos的默认样式与你的app风格不符，可以在你的app的`colors`文件里添加以下数据进行修改  -
 
 ```java  
 
