@@ -148,7 +148,7 @@ public class GlideEngine implements ImageEngine {
     
 ```java   
     
-EasyPhotos.createAlbum(this, false, GlideEngine.getInstance())
+EasyPhotos.createAlbum(this, false, GlideEngine.getInstance())//参数说明：上下文，是否显示相机按钮，[配置Glide为图片加载引擎]
                         .start(101);
     
 ```
