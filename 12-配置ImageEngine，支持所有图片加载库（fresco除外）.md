@@ -1,6 +1,6 @@
 #### ImageEngine接口说明    
     
-为支持所有图片加载库以及任意图片加载库的任意版本，EasyPhotos设计了图片加载引擎接口ImageEngine，大家可以通过对ImageEngine接口的实现来配置自己所使用的图片加载库。    
+为支持所有图片加载库（fresco除外）以及任意图片加载库的任意版本，EasyPhotos设计了图片加载引擎接口ImageEngine，大家可以通过对ImageEngine接口的实现来配置自己所使用的图片加载库。    
 ImageEngine接口文件如下：    
 
 ```java   
